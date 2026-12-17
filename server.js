@@ -44,7 +44,7 @@ app.use(helmet());
 // ===============================
 // ✅ FIX: parse comma-separated FRONTEND_URL into multiple origins
 // Example env:
-// FRONTEND_URL="https://multi-ais-chat.netlify.app,https://aifiestaa.netlify.app,https://pintukr.in"
+// FRONTEND_URL="https://multi-ais-chat.netlify.app,https://aifiestaa.netlify.app,https://example.com"
 // ===============================
 const envOrigins = (process.env.FRONTEND_URL || "")
   .split(",")
